@@ -13,8 +13,8 @@ experiments: each day's plan and candidates were written and hash-frozen before 
 
 | | Score | Position |
 |---|---:|---|
-| **Final public leaderboard** | **0.21529** | **63rd of 690 teams (top 10%)** |
-| Best private score (67% of test) | 0.25335 | same submission |
+| **Final private leaderboard** (67% of test, decides the ranking) | **0.25335** | **29th of 690 teams (top 5%)** |
+| Final public leaderboard (33% of test) | 0.21529 | 63rd of 690 |
 | Day 1, own pipeline | 0.29570 public · 0.33640 private | 174th of 686 before the day-3 submissions |
 | Winning team | 0.15579 public | |
 
@@ -152,7 +152,8 @@ experiments targeted them.
 1. **Calibration beats segmentation.** Changing only the pixel aspect ratio (S2) cost +0.12, more than every model
    change combined. The cropped-ruler bug alone moved 58 images by 21%.
 2. **Public→private shift was uniform, not a shake-up.** Every submission except S2 lost 0.026–0.043 on private,
-   and the best submission stayed best. The only reorderings were between near-ties: S1, S3 and S4 finished within
+   and the best submission stayed best. Many other teams fell further, so we climbed from 63rd on the public board to
+   29th on the private one: a robust, unexotic pipeline beats one tuned to the 33% public split. The only reorderings were between near-ties: S1, S3 and S4 finished within
    0.001 of each other on private, so the public board's 0.011 spread between them was mostly noise.
 3. **The overfitting hedge was the wrong call.** `final_A` removed the scanner constants that had been tuned on the
    public leaderboard, expecting them to overfit. It was worse on private too (0.271 vs 0.253), so those constants
