@@ -1,0 +1,13 @@
+# Inference (D01). A CUDA build of torch is needed for GPU runs; the original run used torch 2.6.0+cu124.
+torch>=2.6
+segmentation-models-pytorch==0.5.0
+rapidocr-onnxruntime==1.2.3
+opencv-python-headless
+numpy
+pandas
+scipy
+Pillow
+# Figures and review tooling
+matplotlib
+# Data download
+kaggle

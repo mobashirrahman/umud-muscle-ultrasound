@@ -1,0 +1,481 @@
+{
+  "models": [
+    {
+      "file": "apo_resnet34_384x576_f0.pt",
+      "sha256": "59bd01b25a3fcdfd160d82fc1532bbd59ca47a70b5b128cd2dde9dc0a1ee5a19",
+      "bytes": 97895123,
+      "checked_against_published_manifest": false
+    },
+    {
+      "file": "fasc_resnet34_384x576_f0.pt",
+      "sha256": "726aedc0914d15f9a60d2e2d319af8fa07cb857ecdeca0b2dcc3bc27d463b97c",
+      "bytes": 97895407,
+      "checked_against_published_manifest": false
+    },
+    {
+      "file": "apo_r34_f0.pt",
+      "sha256": "de270ef650a57ab0fd01fbd3c19a58a064c016eccb8aaef22f1105de0389e04e",
+      "bytes": 97882663,
+      "checked_against_published_manifest": true
+    },
+    {
+      "file": "apo_r34_f1.pt",
+      "sha256": "d6dd441dbbd32b4441da0a533ca88d6629e380c8bfa1e892fe4fc4b67d036960",
+      "bytes": 97882663,
+      "checked_against_published_manifest": true
+    },
+    {
+      "file": "apo_r34_f2.pt",
+      "sha256": "69713b5a03d2a7cb4e1f0d498d1161414ebf3b16d5cd7cd1698b7333b49af6e0",
+      "bytes": 97882663,
+      "checked_against_published_manifest": true
+    },
+    {
+      "file": "apo_r34_f3.pt",
+      "sha256": "5dfb0196d857ad45504a18829003b422a7e3782eb4d534db919fe09f1c7a8627",
+      "bytes": 97882663,
+      "checked_against_published_manifest": true
+    },
+    {
+      "file": "apo_r34_f4.pt",
+      "sha256": "c76872cc5740260700f8c899b30a1881c96247ce362233522c064f6e9c400536",
+      "bytes": 97882663,
+      "checked_against_published_manifest": true
+    },
+    {
+      "file": "fasc_r34_f0.pt",
+      "sha256": "9842e2be8bf815de29822c0ff406ce08979822d2805683dae442353e8886256a",
+      "bytes": 97882947,
+      "checked_against_published_manifest": true
+    },
+    {
+      "file": "fasc_r34_f1.pt",
+      "sha256": "d2a30df2136fc5015c39f5214ef7fd9e68e6d1d1dfffa8b433b780ece753d104",
+      "bytes": 97882947,
+      "checked_against_published_manifest": true
+    },
+    {
+      "file": "fasc_r34_f2.pt",
+      "sha256": "eca288f3746dc673d2b26c130ab68fb0b33ed24a2ecb1b5445b6a46758336a4c",
+      "bytes": 97882947,
+      "checked_against_published_manifest": true
+    },
+    {
+      "file": "fasc_r34_f3.pt",
+      "sha256": "799a0b214b88d06bb34aa6efc8116c89d38ee6e985b6192f41e2e395548f372a",
+      "bytes": 97882947,
+      "checked_against_published_manifest": true
+    },
+    {
+      "file": "fasc_r34_f4.pt",
+      "sha256": "9a1faaf535c43fff2efa8155409aa30b1155403a71aa7db3424941fc2cc7c934",
+      "bytes": 97882947,
+      "checked_against_published_manifest": true
+    }
+  ],
+  "training": {
+    "description": "5-fold ResNet-34 U-Net ensemble for UMUD apo and fasc, trained on Colab",
+    "loader_contract": "seg.py (mawra_30652): checkpoints_ens/{apo,fasc}_r34_f{f}.pt, dict(encoder, state, size), smp.Unet(encoder, in_channels=1, classes=1), torch.load(weights_only=True)",
+    "architecture": {
+      "encoder": "resnet34",
+      "encoder_weights_init": "imagenet",
+      "in_channels": 1,
+      "classes": 1
+    },
+    "folds": {
+      "n": 5,
+      "rule": "kickstart cell 2: dHash 16x16 union-find, Hamming<=12 groups; groups permuted with default_rng(seed) and assigned round-robin",
+      "seed": 0,
+      "max_dist": 12,
+      "base_size": [
+        512,
+        768
+      ],
+      "prep_stats": [
+        {
+          "task": "apo",
+          "n": 1048,
+          "n_groups": 1015,
+          "largest_group": 3,
+          "fold_sizes": [
+            207,
+            213,
+            210,
+            207,
+            211
+          ],
+          "near_dup_pairs_cross_fold": 0,
+          "mask_fg_fraction_mean": 0.03191333266008294
+        },
+        {
+          "task": "fasc",
+          "n": 2761,
+          "n_groups": 1521,
+          "largest_group": 157,
+          "fold_sizes": [
+            561,
+            475,
+            629,
+            591,
+            505
+          ],
+          "near_dup_pairs_cross_fold": 0,
+          "mask_fg_fraction_mean": 0.002519325920454074
+        }
+      ],
+      "files": {
+        "apo_X.npy": {
+          "bytes": 412090496,
+          "sha256": "92d552f3dcffc5402393ba3598358d28b0a878ea9e616066cf404f2bc57a2d9f"
+        },
+        "apo_Ybit.npy": {
+          "bytes": 51511424,
+          "sha256": "7b15313c05a48138597efcd5e21cd72fc8c20e550058283c307b052df74c08e0"
+        },
+        "apo_meta.npz": {
+          "bytes": 61776,
+          "sha256": "98505703291bf73794bbb5b0de4c707074eed26c63ecfbe13f2355a6e8a0aad3"
+        },
+        "fasc_X.npy": {
+          "bytes": 1085669504,
+          "sha256": "1f10fa9cb472b30df5ce7addbc136e456fd5f77fbee8acaddf56a1d048ef924f"
+        },
+        "fasc_Ybit.npy": {
+          "bytes": 135708800,
+          "sha256": "0e83b64dac7df53b506a31bd6f6a2af65ebe9046598a0b913f4221f068390995"
+        },
+        "fasc_meta.npz": {
+          "bytes": 161130,
+          "sha256": "c5ab8d918d0f05e29f59658ebf50a9a51735ed5d994870c2c81056f9cfca0014"
+        }
+      }
+    },
+    "training": {
+      "epochs": 15,
+      "batch": 8,
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "scheduler": "OneCycleLR pct 0.1",
+      "loss": "BCE + soft Dice (eps 1)",
+      "augment": "kickstart augment_frame",
+      "input_size": [
+        384,
+        576
+      ],
+      "weights_saved": "final epoch (no validation selection)",
+      "precision": "bf16 autocast (CUDA)",
+      "seeds": {
+        "apo": "fold seed = 0 + fold",
+        "fasc": "fold seed = 500 + fold"
+      }
+    },
+    "validation": {
+      "note": "Dice at 384x576 on 512x768 base arrays, threshold 0.5; TTA = mean of plain and h-flip probabilities",
+      "summary": {
+        "apo": {
+          "folds": 5,
+          "mean_val_dice_tta": 0.7840910532660755,
+          "per_fold_val_dice_tta": [
+            0.7873981135365519,
+            0.7670237774872984,
+            0.7840764352491367,
+            0.789378052898364,
+            0.7925788871590271
+          ]
+        },
+        "fasc": {
+          "folds": 5,
+          "mean_val_dice_tta": 0.14727603030046907,
+          "per_fold_val_dice_tta": [
+            0.15812008932807312,
+            0.14964214149598767,
+            0.1256517170606427,
+            0.1546695605470547,
+            0.14829664307058726
+          ]
+        }
+      }
+    },
+    "run": {
+      "session": "umud-ens-train",
+      "gpu": "NVIDIA L4 (A100 refused at allocation)",
+      "libraries": {
+        "segmentation_models_pytorch": "0.5.0"
+      },
+      "session_stop_balance_cu": 180.652937,
+      "cu_note": "balance delta 15.67 CU is account-wide over 15:40-16:55 UTC, includes other lanes; upper bound for this lane"
+    },
+    "checkpoints": [
+      {
+        "file": "checkpoints/apo_r34_f0.pt",
+        "sha256": "de270ef650a57ab0fd01fbd3c19a58a064c016eccb8aaef22f1105de0389e04e",
+        "bytes": 97882663,
+        "task": "apo",
+        "fold": 0,
+        "seed": 0,
+        "n_train": 841,
+        "n_val": 207,
+        "epochs": 15,
+        "batch": 8,
+        "lr": 0.0003,
+        "size": [
+          384,
+          576
+        ],
+        "val_dice_mean_tta": 0.7873981135365519,
+        "val_dice_mean_plain": 0.7860602603758817,
+        "val_dice_pooled_tta": 0.7997753940109619,
+        "val_dice_std_tta": 0.1441805036769148,
+        "train_loss_last": 0.27997410936014994,
+        "train_s": 185.4,
+        "torch": "2.11.0+cu130",
+        "smp": "0.5.0",
+        "device": "NVIDIA L4",
+        "amp": "bf16 autocast"
+      },
+      {
+        "file": "checkpoints/apo_r34_f1.pt",
+        "sha256": "d6dd441dbbd32b4441da0a533ca88d6629e380c8bfa1e892fe4fc4b67d036960",
+        "bytes": 97882663,
+        "task": "apo",
+        "fold": 1,
+        "seed": 1,
+        "n_train": 835,
+        "n_val": 213,
+        "epochs": 15,
+        "batch": 8,
+        "lr": 0.0003,
+        "size": [
+          384,
+          576
+        ],
+        "val_dice_mean_tta": 0.7670237774872984,
+        "val_dice_mean_plain": 0.7667685710782329,
+        "val_dice_pooled_tta": 0.7761142982133448,
+        "val_dice_std_tta": 0.1785600699980882,
+        "train_loss_last": 0.2699675899572097,
+        "train_s": 183.1,
+        "torch": "2.11.0+cu130",
+        "smp": "0.5.0",
+        "device": "NVIDIA L4",
+        "amp": "bf16 autocast"
+      },
+      {
+        "file": "checkpoints/apo_r34_f2.pt",
+        "sha256": "69713b5a03d2a7cb4e1f0d498d1161414ebf3b16d5cd7cd1698b7333b49af6e0",
+        "bytes": 97882663,
+        "task": "apo",
+        "fold": 2,
+        "seed": 2,
+        "n_train": 838,
+        "n_val": 210,
+        "epochs": 15,
+        "batch": 8,
+        "lr": 0.0003,
+        "size": [
+          384,
+          576
+        ],
+        "val_dice_mean_tta": 0.7840764352491367,
+        "val_dice_mean_plain": 0.7839648049115283,
+        "val_dice_pooled_tta": 0.7930836331699759,
+        "val_dice_std_tta": 0.14418570529362756,
+        "train_loss_last": 0.27222713828086853,
+        "train_s": 183.0,
+        "torch": "2.11.0+cu130",
+        "smp": "0.5.0",
+        "device": "NVIDIA L4",
+        "amp": "bf16 autocast"
+      },
+      {
+        "file": "checkpoints/apo_r34_f3.pt",
+        "sha256": "5dfb0196d857ad45504a18829003b422a7e3782eb4d534db919fe09f1c7a8627",
+        "bytes": 97882663,
+        "task": "apo",
+        "fold": 3,
+        "seed": 3,
+        "n_train": 841,
+        "n_val": 207,
+        "epochs": 15,
+        "batch": 8,
+        "lr": 0.0003,
+        "size": [
+          384,
+          576
+        ],
+        "val_dice_mean_tta": 0.789378052898364,
+        "val_dice_mean_plain": 0.7889756076338067,
+        "val_dice_pooled_tta": 0.7964650771182258,
+        "val_dice_std_tta": 0.14653297204297377,
+        "train_loss_last": 0.2717482871952511,
+        "train_s": 184.8,
+        "torch": "2.11.0+cu130",
+        "smp": "0.5.0",
+        "device": "NVIDIA L4",
+        "amp": "bf16 autocast"
+      },
+      {
+        "file": "checkpoints/apo_r34_f4.pt",
+        "sha256": "c76872cc5740260700f8c899b30a1881c96247ce362233522c064f6e9c400536",
+        "bytes": 97882663,
+        "task": "apo",
+        "fold": 4,
+        "seed": 4,
+        "n_train": 837,
+        "n_val": 211,
+        "epochs": 15,
+        "batch": 8,
+        "lr": 0.0003,
+        "size": [
+          384,
+          576
+        ],
+        "val_dice_mean_tta": 0.7925788871590271,
+        "val_dice_mean_plain": 0.7921595153907397,
+        "val_dice_pooled_tta": 0.8002015791621302,
+        "val_dice_std_tta": 0.13576636233354591,
+        "train_loss_last": 0.2750378934523234,
+        "train_s": 183.1,
+        "torch": "2.11.0+cu130",
+        "smp": "0.5.0",
+        "device": "NVIDIA L4",
+        "amp": "bf16 autocast"
+      },
+      {
+        "file": "checkpoints/fasc_r34_f0.pt",
+        "sha256": "9842e2be8bf815de29822c0ff406ce08979822d2805683dae442353e8886256a",
+        "bytes": 97882947,
+        "task": "fasc",
+        "fold": 0,
+        "seed": 500,
+        "n_train": 2200,
+        "n_val": 561,
+        "epochs": 15,
+        "batch": 8,
+        "lr": 0.0003,
+        "size": [
+          384,
+          576
+        ],
+        "val_dice_mean_tta": 0.15812008932807312,
+        "val_dice_mean_plain": 0.1562462818155245,
+        "val_dice_pooled_tta": 0.1778789262803878,
+        "val_dice_std_tta": 0.07088061623336253,
+        "train_loss_last": 0.7718334354053844,
+        "train_s": 479.3,
+        "torch": "2.11.0+cu130",
+        "smp": "0.5.0",
+        "device": "NVIDIA L4",
+        "amp": "bf16 autocast"
+      },
+      {
+        "file": "checkpoints/fasc_r34_f1.pt",
+        "sha256": "d2a30df2136fc5015c39f5214ef7fd9e68e6d1d1dfffa8b433b780ece753d104",
+        "bytes": 97882947,
+        "task": "fasc",
+        "fold": 1,
+        "seed": 501,
+        "n_train": 2286,
+        "n_val": 475,
+        "epochs": 15,
+        "batch": 8,
+        "lr": 0.0003,
+        "size": [
+          384,
+          576
+        ],
+        "val_dice_mean_tta": 0.14964214149598767,
+        "val_dice_mean_plain": 0.14779970291880465,
+        "val_dice_pooled_tta": 0.1911171288634806,
+        "val_dice_std_tta": 0.08503813169010012,
+        "train_loss_last": 0.7642482450133876,
+        "train_s": 496.7,
+        "torch": "2.11.0+cu130",
+        "smp": "0.5.0",
+        "device": "NVIDIA L4",
+        "amp": "bf16 autocast"
+      },
+      {
+        "file": "checkpoints/fasc_r34_f2.pt",
+        "sha256": "eca288f3746dc673d2b26c130ab68fb0b33ed24a2ecb1b5445b6a46758336a4c",
+        "bytes": 97882947,
+        "task": "fasc",
+        "fold": 2,
+        "seed": 502,
+        "n_train": 2132,
+        "n_val": 629,
+        "epochs": 15,
+        "batch": 8,
+        "lr": 0.0003,
+        "size": [
+          384,
+          576
+        ],
+        "val_dice_mean_tta": 0.1256517170606427,
+        "val_dice_mean_plain": 0.12432834317221247,
+        "val_dice_pooled_tta": 0.17533374500117618,
+        "val_dice_std_tta": 0.08263477473246679,
+        "train_loss_last": 0.7639418257806534,
+        "train_s": 463.8,
+        "torch": "2.11.0+cu130",
+        "smp": "0.5.0",
+        "device": "NVIDIA L4",
+        "amp": "bf16 autocast"
+      },
+      {
+        "file": "checkpoints/fasc_r34_f3.pt",
+        "sha256": "799a0b214b88d06bb34aa6efc8116c89d38ee6e985b6192f41e2e395548f372a",
+        "bytes": 97882947,
+        "task": "fasc",
+        "fold": 3,
+        "seed": 503,
+        "n_train": 2170,
+        "n_val": 591,
+        "epochs": 15,
+        "batch": 8,
+        "lr": 0.0003,
+        "size": [
+          384,
+          576
+        ],
+        "val_dice_mean_tta": 0.1546695605470547,
+        "val_dice_mean_plain": 0.15215673895475332,
+        "val_dice_pooled_tta": 0.18568326018444767,
+        "val_dice_std_tta": 0.07751123482281483,
+        "train_loss_last": 0.7704411923225516,
+        "train_s": 472.9,
+        "torch": "2.11.0+cu130",
+        "smp": "0.5.0",
+        "device": "NVIDIA L4",
+        "amp": "bf16 autocast"
+      },
+      {
+        "file": "checkpoints/fasc_r34_f4.pt",
+        "sha256": "9a1faaf535c43fff2efa8155409aa30b1155403a71aa7db3424941fc2cc7c934",
+        "bytes": 97882947,
+        "task": "fasc",
+        "fold": 4,
+        "seed": 504,
+        "n_train": 2256,
+        "n_val": 505,
+        "epochs": 15,
+        "batch": 8,
+        "lr": 0.0003,
+        "size": [
+          384,
+          576
+        ],
+        "val_dice_mean_tta": 0.14829664307058726,
+        "val_dice_mean_plain": 0.1467539662083868,
+        "val_dice_pooled_tta": 0.18607668506207758,
+        "val_dice_std_tta": 0.08348127335321462,
+        "train_loss_last": 0.7649058342402708,
+        "train_s": 491.6,
+        "torch": "2.11.0+cu130",
+        "smp": "0.5.0",
+        "device": "NVIDIA L4",
+        "amp": "bf16 autocast"
+      }
+    ]
+  }
+}

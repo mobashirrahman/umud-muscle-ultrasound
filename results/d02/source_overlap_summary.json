@@ -1,0 +1,17 @@
+{
+  "neuage": {
+    "images": 249,
+    "groups": 124,
+    "train_possible_matches": 0,
+    "test_possible_matches": 0,
+    "no_detected_overlap_images": 249
+  },
+  "static35": {
+    "images": 35,
+    "groups": 35,
+    "train_possible_matches": 23,
+    "test_possible_matches": 0,
+    "no_detected_overlap_images": 12
+  },
+  "caveat": "No detected overlap is not proof of independence; full-frame and morphology-cropped dHash screening cannot exclude all shared acquisitions."
+}

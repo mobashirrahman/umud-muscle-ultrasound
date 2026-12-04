@@ -1,0 +1,36 @@
+{
+  "synthetic_geometry": {
+    "vertical_inner_mt_mm": 18.500000000000004,
+    "bounded_depth_fit_pa": 25.2,
+    "line_intersection": true
+  },
+  "full_dataset_content_order_and_alias_invariance": true,
+  "renamed_raw_image_inference": {
+    "layouts": 11,
+    "max_probability_difference": 0.0
+  },
+  "seconds": 899.9491200447083,
+  "raw_image_inference_executed": true,
+  "raw_map_cache_source": null,
+  "lumify_calibration": "Repeated major/minor tick spacing, all recognized Lumify images",
+  "test_labels_used": false,
+  "leaderboard_scores_seen_before_freeze": false,
+  "valid_head_median": {
+    "valid_head_count_histogram": {
+      "0": 0,
+      "1": 5,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 1,
+      "6": 302
+    },
+    "rows_with_only_public_pair": 5,
+    "public_pair_valid_on_all309": true,
+    "single_valid_head_reproduced_exactly": true,
+    "changed_rows": 0,
+    "unconditional_median_control_sha256": "cccc27d2f19bd74880c14630f3ec087a35f6c660a0a7195cc7e3e6664f05f7de",
+    "final_sha256": "cccc27d2f19bd74880c14630f3ec087a35f6c660a0a7195cc7e3e6664f05f7de",
+    "leaderboard_scores_used": false
+  }
+}

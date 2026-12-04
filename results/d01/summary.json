@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "submissions": [
+    {
+      "name": "S1_supported_depth",
+      "label": "Supported-depth ensemble",
+      "submission_id": "58281850",
+      "status": "COMPLETE",
+      "public_score": 0.2957,
+      "public_difference_to_S1": 0.0,
+      "sha256": "aaaa351db3e32ccb3ca40f80c6a603d6793aea178e70bfb94902c0296e6301ff",
+      "sha256_matches_submitted": true
+    },
+    {
+      "name": "S2_square_pixels",
+      "label": "Square pixels",
+      "submission_id": "58281852",
+      "status": "COMPLETE",
+      "public_score": 0.41829,
+      "public_difference_to_S1": 0.12258999999999998,
+      "sha256": "4abbf0f44c9a1881d9f1ecf0ef4401f1777387305c94c07ab4d2f6ef507e4a29",
+      "sha256_matches_submitted": true
+    },
+    {
+      "name": "S3_apo_threshold060",
+      "label": "Aponeurosis threshold 0.6",
+      "submission_id": "58281857",
+      "status": "COMPLETE",
+      "public_score": 0.30694,
+      "public_difference_to_S1": 0.011239999999999972,
+      "sha256": "6cbfd9ce9fe1c11ee87e5622d18a43bef9e8e29c79ce254da520b1fd293285b4",
+      "sha256_matches_submitted": true
+    },
+    {
+      "name": "S4_observed_deep_angle",
+      "label": "Observed deep angle",
+      "submission_id": "58281859",
+      "status": "COMPLETE",
+      "public_score": 0.29867,
+      "public_difference_to_S1": 0.0029699999999999727,
+      "sha256": "406db57d2569332eea327093f7c251d4aea2786b39f59afc092fccc183a4bb17",
+      "sha256_matches_submitted": true
+    },
+    {
+      "name": "S5_robust_model_median",
+      "label": "Median of valid model heads",
+      "submission_id": "58281861",
+      "status": "COMPLETE",
+      "public_score": 0.32047,
+      "public_difference_to_S1": 0.02476999999999996,
+      "sha256": "cccc27d2f19bd74880c14630f3ec087a35f6c660a0a7195cc7e3e6664f05f7de",
+      "sha256_matches_submitted": false
+    }
+  ],
+  "best_submission_id": 58281850,
+  "best_public_score": 0.2957,
+  "daily_slots_used": 5,
+  "note": "Scores copied from the original 12 November 2026 receipts; rebuilt CSVs compared by SHA-256."
+}

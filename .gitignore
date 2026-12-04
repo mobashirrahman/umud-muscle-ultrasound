@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+# Competition data, checkpoints and caches are never committed
+data/
+assets/
+checkpoints*/
+raw_maps/
+cache/
+*.pth
+*.pt
+*.tif
+*.zip

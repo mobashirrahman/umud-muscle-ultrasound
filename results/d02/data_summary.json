@@ -1,0 +1,26 @@
+{
+  "images": 593,
+  "qualified_views": 126,
+  "qualified_subjects": 87,
+  "splits": {
+    "development": {
+      "views": 93,
+      "subjects": 64
+    },
+    "audit": {
+      "views": 31,
+      "subjects": 21
+    },
+    "quarantine": {
+      "views": 2,
+      "subjects": 2
+    }
+  },
+  "transfer_measured": 35,
+  "transfer_no_detected_overlap": 12,
+  "transfer_layout_blocks": 2,
+  "unsupported_reference_views": 123,
+  "all_raw_inputs_preserved": true,
+  "pair_quarantined_subjects": 2,
+  "overlap_screened_unique_raw_inputs": 248
+}

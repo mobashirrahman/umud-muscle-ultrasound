@@ -1,0 +1,44 @@
+{
+  "legacy_512": {
+    "n": 8,
+    "n_alt": 8,
+    "median_ratio": 0.9974737999999999,
+    "p95_abs_diff": 0.007636760000000027,
+    "outliers_gt1pct": 1
+  },
+  "legacy_853": {
+    "n": 12,
+    "n_alt": 12,
+    "median_ratio": 0.9987984000000001,
+    "p95_abs_diff": 0.0012015999999999138,
+    "outliers_gt1pct": 0
+  },
+  "philips_lumify": {
+    "n": 58,
+    "n_alt": 0,
+    "median_ratio": null,
+    "p95_abs_diff": null,
+    "outliers_gt1pct": 0
+  },
+  "siemens_juniper": {
+    "n": 91,
+    "n_alt": 91,
+    "median_ratio": 1.0016527499999999,
+    "p95_abs_diff": 0.005757818181818086,
+    "outliers_gt1pct": 4
+  },
+  "telemed_artus_1088x644": {
+    "n": 50,
+    "n_alt": 50,
+    "median_ratio": 1.0008556999999998,
+    "p95_abs_diff": 0.0008556999999997927,
+    "outliers_gt1pct": 0
+  },
+  "telemed_artus_1200x800": {
+    "n": 90,
+    "n_alt": 90,
+    "median_ratio": 1.0028693999999998,
+    "p95_abs_diff": 0.2904218599999998,
+    "outliers_gt1pct": 26
+  }
+}

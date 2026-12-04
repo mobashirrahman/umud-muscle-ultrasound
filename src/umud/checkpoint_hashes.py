@@ -1,0 +1,14 @@
+"""Pinned SHA-256 hashes of the twelve original public checkpoints used in D01."""
+
+EXPECTED = {'apo_r34_f0.pt': 'de270ef650a57ab0fd01fbd3c19a58a064c016eccb8aaef22f1105de0389e04e',
+ 'apo_r34_f1.pt': 'd6dd441dbbd32b4441da0a533ca88d6629e380c8bfa1e892fe4fc4b67d036960',
+ 'apo_r34_f2.pt': '69713b5a03d2a7cb4e1f0d498d1161414ebf3b16d5cd7cd1698b7333b49af6e0',
+ 'apo_r34_f3.pt': '5dfb0196d857ad45504a18829003b422a7e3782eb4d534db919fe09f1c7a8627',
+ 'apo_r34_f4.pt': 'c76872cc5740260700f8c899b30a1881c96247ce362233522c064f6e9c400536',
+ 'apo_resnet34_384x576_f0.pt': '59bd01b25a3fcdfd160d82fc1532bbd59ca47a70b5b128cd2dde9dc0a1ee5a19',
+ 'fasc_r34_f0.pt': '9842e2be8bf815de29822c0ff406ce08979822d2805683dae442353e8886256a',
+ 'fasc_r34_f1.pt': 'd2a30df2136fc5015c39f5214ef7fd9e68e6d1d1dfffa8b433b780ece753d104',
+ 'fasc_r34_f2.pt': 'eca288f3746dc673d2b26c130ab68fb0b33ed24a2ecb1b5445b6a46758336a4c',
+ 'fasc_r34_f3.pt': '799a0b214b88d06bb34aa6efc8116c89d38ee6e985b6192f41e2e395548f372a',
+ 'fasc_r34_f4.pt': '9a1faaf535c43fff2efa8155409aa30b1155403a71aa7db3424941fc2cc7c934',
+ 'fasc_resnet34_384x576_f0.pt': '726aedc0914d15f9a60d2e2d319af8fa07cb857ecdeca0b2dcc3bc27d463b97c'}

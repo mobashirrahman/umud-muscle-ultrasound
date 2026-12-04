@@ -1,0 +1,146 @@
+{
+  "rows": 309,
+  "candidates": 5,
+  "exact_coverage": true,
+  "finite": true,
+  "published_metric_format_and_alignment": true,
+  "score_is_not_clean_cv": true,
+  "pairwise_differences": [
+    {
+      "a": "S1_supported_depth",
+      "b": "S2_square_pixels",
+      "mean_absolute_prediction_difference": {
+        "pa_deg": 1.5465113268608415,
+        "fl_mm": 6.856375404530744,
+        "mt_mm": 0.0
+      },
+      "different_rows": 289
+    },
+    {
+      "a": "S1_supported_depth",
+      "b": "S3_apo_threshold060",
+      "mean_absolute_prediction_difference": {
+        "pa_deg": 0.058275080906148816,
+        "fl_mm": 0.5283074433656955,
+        "mt_mm": 0.05983818770226546
+      },
+      "different_rows": 309
+    },
+    {
+      "a": "S1_supported_depth",
+      "b": "S4_observed_deep_angle",
+      "mean_absolute_prediction_difference": {
+        "pa_deg": 0.32497411003236243,
+        "fl_mm": 0.47405825242718425,
+        "mt_mm": 0.0
+      },
+      "different_rows": 309
+    },
+    {
+      "a": "S1_supported_depth",
+      "b": "S5_robust_model_median",
+      "mean_absolute_prediction_difference": {
+        "pa_deg": 0.16530420711974111,
+        "fl_mm": 1.7917702265372168,
+        "mt_mm": 0.09179611650485445
+      },
+      "different_rows": 309
+    },
+    {
+      "a": "S2_square_pixels",
+      "b": "S3_apo_threshold060",
+      "mean_absolute_prediction_difference": {
+        "pa_deg": 1.5410453074433657,
+        "fl_mm": 6.881239482200647,
+        "mt_mm": 0.05983818770226546
+      },
+      "different_rows": 309
+    },
+    {
+      "a": "S2_square_pixels",
+      "b": "S4_observed_deep_angle",
+      "mean_absolute_prediction_difference": {
+        "pa_deg": 1.5383398058252427,
+        "fl_mm": 6.848032362459547,
+        "mt_mm": 0.0
+      },
+      "different_rows": 309
+    },
+    {
+      "a": "S2_square_pixels",
+      "b": "S5_robust_model_median",
+      "mean_absolute_prediction_difference": {
+        "pa_deg": 1.615071197411003,
+        "fl_mm": 7.715822006472493,
+        "mt_mm": 0.09179611650485445
+      },
+      "different_rows": 309
+    },
+    {
+      "a": "S3_apo_threshold060",
+      "b": "S4_observed_deep_angle",
+      "mean_absolute_prediction_difference": {
+        "pa_deg": 0.34093203883495143,
+        "fl_mm": 0.8655307443365696,
+        "mt_mm": 0.05983818770226546
+      },
+      "different_rows": 309
+    },
+    {
+      "a": "S3_apo_threshold060",
+      "b": "S5_robust_model_median",
+      "mean_absolute_prediction_difference": {
+        "pa_deg": 0.18790291262135925,
+        "fl_mm": 2.1030032362459545,
+        "mt_mm": 0.11610679611650478
+      },
+      "different_rows": 309
+    },
+    {
+      "a": "S4_observed_deep_angle",
+      "b": "S5_robust_model_median",
+      "mean_absolute_prediction_difference": {
+        "pa_deg": 0.38170873786407766,
+        "fl_mm": 1.9114401294498382,
+        "mt_mm": 0.09179611650485445
+      },
+      "different_rows": 309
+    }
+  ],
+  "runtime_checks": {
+    "synthetic_geometry": {
+      "vertical_inner_mt_mm": 18.500000000000004,
+      "bounded_depth_fit_pa": 25.2,
+      "line_intersection": true
+    },
+    "full_dataset_content_order_and_alias_invariance": true,
+    "renamed_raw_image_inference": {
+      "layouts": 11,
+      "max_probability_difference": 0.0
+    },
+    "seconds": 899.9491200447083,
+    "raw_image_inference_executed": true,
+    "raw_map_cache_source": null,
+    "lumify_calibration": "Repeated major/minor tick spacing, all recognized Lumify images",
+    "test_labels_used": false,
+    "leaderboard_scores_seen_before_freeze": false,
+    "valid_head_median": {
+      "valid_head_count_histogram": {
+        "0": 0,
+        "1": 5,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 1,
+        "6": 302
+      },
+      "rows_with_only_public_pair": 5,
+      "public_pair_valid_on_all309": true,
+      "single_valid_head_reproduced_exactly": true,
+      "changed_rows": 0,
+      "unconditional_median_control_sha256": "cccc27d2f19bd74880c14630f3ec087a35f6c660a0a7195cc7e3e6664f05f7de",
+      "final_sha256": "cccc27d2f19bd74880c14630f3ec087a35f6c660a0a7195cc7e3e6664f05f7de",
+      "leaderboard_scores_used": false
+    }
+  }
+}

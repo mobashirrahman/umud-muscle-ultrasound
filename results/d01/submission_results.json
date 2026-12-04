@@ -1,0 +1,67 @@
+[
+  {
+    "ref": 58281861,
+    "totalBytes": 10761,
+    "date": "2026-11-12T18:32:09.857Z",
+    "description": "D01 S5_robust_model_median sha256=58771fffd00326cb",
+    "fileName": "S5_robust_model_median.csv",
+    "publicScore": "0.32047",
+    "status": "COMPLETE",
+    "submittedBy": "mdmobashirrahman",
+    "submittedByRef": "mdmobashirrahman",
+    "teamName": "Md Mobashir Rahman",
+    "url": "/submissions/58281861/58281861.raw"
+  },
+  {
+    "ref": 58281859,
+    "totalBytes": 10806,
+    "date": "2026-11-12T18:32:04.307Z",
+    "description": "D01 S4_observed_deep_angle sha256=406db57d2569332e",
+    "fileName": "S4_observed_deep_angle.csv",
+    "publicScore": "0.29867",
+    "status": "COMPLETE",
+    "submittedBy": "mdmobashirrahman",
+    "submittedByRef": "mdmobashirrahman",
+    "teamName": "Md Mobashir Rahman",
+    "url": "/submissions/58281859/58281859.raw"
+  },
+  {
+    "ref": 58281857,
+    "totalBytes": 10783,
+    "date": "2026-11-12T18:31:58.727Z",
+    "description": "D01 S3_apo_threshold060 sha256=6cbfd9ce9fe1c11e",
+    "fileName": "S3_apo_threshold060.csv",
+    "publicScore": "0.30694",
+    "status": "COMPLETE",
+    "submittedBy": "mdmobashirrahman",
+    "submittedByRef": "mdmobashirrahman",
+    "teamName": "Md Mobashir Rahman",
+    "url": "/submissions/58281857/58281857.raw"
+  },
+  {
+    "ref": 58281852,
+    "totalBytes": 10778,
+    "date": "2026-11-12T18:31:53.183Z",
+    "description": "D01 S2_square_pixels sha256=4abbf0f44c9a1881",
+    "fileName": "S2_square_pixels.csv",
+    "publicScore": "0.41829",
+    "status": "COMPLETE",
+    "submittedBy": "mdmobashirrahman",
+    "submittedByRef": "mdmobashirrahman",
+    "teamName": "Md Mobashir Rahman",
+    "url": "/submissions/58281852/58281852.raw"
+  },
+  {
+    "ref": 58281850,
+    "totalBytes": 10793,
+    "date": "2026-11-12T18:31:47.647Z",
+    "description": "D01 S1_supported_depth sha256=aaaa351db3e32ccb",
+    "fileName": "S1_supported_depth.csv",
+    "publicScore": "0.29570",
+    "status": "COMPLETE",
+    "submittedBy": "mdmobashirrahman",
+    "submittedByRef": "mdmobashirrahman",
+    "teamName": "Md Mobashir Rahman",
+    "url": "/submissions/58281850/58281850.raw"
+  }
+]

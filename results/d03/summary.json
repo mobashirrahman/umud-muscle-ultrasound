@@ -1,0 +1,13 @@
+{
+  "submission_id": "58344745",
+  "public_score": 0.21529,
+  "rank_at_submission": 57,
+  "team": "Md Mobashir Rahman",
+  "description": "Public geometry-first A_plus_v2 LB0.21529 rebuilt",
+  "source_notebook": "shivateja005/umud-geometry-first-solution-lb-0-215",
+  "source_dataset": "shivateja005/umud-solution-code-and-measurements",
+  "license": "GPL-3.0-only",
+  "sha256": "087162624c7c660bc91ff92eaed5e907ba8dae9455358196339446b43334911a",
+  "local_build": "work/baseline215/out/A_plus_v2.csv (rebuilt from the public cache; one FL value differs by 1e-4 from the reference)",
+  "note": "Public LB 0.21529; top-3 cutoff 0.17080; remaining error mostly Telemed FL."
+}

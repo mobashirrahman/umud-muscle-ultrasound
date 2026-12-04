@@ -1,0 +1,268 @@
+[
+  {
+    "name": "S1_supported_depth",
+    "file": "work/day1/final_run/submissions/S1_supported_depth.csv",
+    "sha256": "aaaa351db3e32ccb3ca40f80c6a603d6793aea178e70bfb94902c0296e6301ff",
+    "params": {
+      "square": false,
+      "apo_thr": 0.5,
+      "pa_mode": "depth_fit",
+      "fusion": "mean"
+    },
+    "rows": 309,
+    "summaries": {
+      "pa_deg": {
+        "count": 309.0,
+        "mean": 15.713533980582524,
+        "std": 4.26258819724163,
+        "min": 9.654,
+        "25%": 12.572,
+        "50%": 14.666,
+        "75%": 18.031,
+        "max": 33.423
+      },
+      "fl_mm": {
+        "count": 309.0,
+        "mean": 83.20709061488672,
+        "std": 21.554719482720607,
+        "min": 30.0,
+        "25%": 68.917,
+        "50%": 83.902,
+        "75%": 96.585,
+        "max": 137.168
+      },
+      "mt_mm": {
+        "count": 309.0,
+        "mean": 21.338825242718446,
+        "std": 4.008213581972821,
+        "min": 12.401,
+        "25%": 18.459,
+        "50%": 20.802,
+        "75%": 24.787,
+        "max": 33.739
+      }
+    },
+    "fallback_counts": [
+      0,
+      6,
+      5,
+      6,
+      7,
+      6
+    ],
+    "local_file": "work/day1/final_run/submissions/S1_supported_depth.csv"
+  },
+  {
+    "name": "S2_square_pixels",
+    "file": "work/day1/final_run/submissions/S2_square_pixels.csv",
+    "sha256": "4abbf0f44c9a1881d9f1ecf0ef4401f1777387305c94c07ab4d2f6ef507e4a29",
+    "params": {
+      "square": true,
+      "apo_thr": 0.5,
+      "pa_mode": "depth_fit",
+      "fusion": "mean"
+    },
+    "rows": 309,
+    "summaries": {
+      "pa_deg": {
+        "count": 309.0,
+        "mean": 16.116116504854368,
+        "std": 4.5208129777606425,
+        "min": 8.853,
+        "25%": 13.217,
+        "50%": 15.082,
+        "75%": 17.83,
+        "max": 39.088
+      },
+      "fl_mm": {
+        "count": 309.0,
+        "mean": 81.41117475728156,
+        "std": 21.36074758852764,
+        "min": 30.0,
+        "25%": 68.155,
+        "50%": 82.406,
+        "75%": 93.657,
+        "max": 137.254
+      },
+      "mt_mm": {
+        "count": 309.0,
+        "mean": 21.338825242718446,
+        "std": 4.008213581972821,
+        "min": 12.401,
+        "25%": 18.459,
+        "50%": 20.802,
+        "75%": 24.787,
+        "max": 33.739
+      }
+    },
+    "fallback_counts": [
+      0,
+      6,
+      5,
+      6,
+      7,
+      6
+    ],
+    "local_file": "work/day1/final_run/submissions/S2_square_pixels.csv"
+  },
+  {
+    "name": "S3_apo_threshold060",
+    "file": "work/day1/final_run/submissions/S3_apo_threshold060.csv",
+    "sha256": "6cbfd9ce9fe1c11ee87e5622d18a43bef9e8e29c79ce254da520b1fd293285b4",
+    "params": {
+      "square": false,
+      "apo_thr": 0.6,
+      "pa_mode": "depth_fit",
+      "fusion": "mean"
+    },
+    "rows": 309,
+    "summaries": {
+      "pa_deg": {
+        "count": 309.0,
+        "mean": 15.735750809061487,
+        "std": 4.271374006334259,
+        "min": 9.709,
+        "25%": 12.57,
+        "50%": 14.665,
+        "75%": 18.035,
+        "max": 33.334
+      },
+      "fl_mm": {
+        "count": 309.0,
+        "mean": 83.1280582524272,
+        "std": 21.44564991936892,
+        "min": 30.0,
+        "25%": 69.032,
+        "50%": 83.623,
+        "75%": 97.331,
+        "max": 137.156
+      },
+      "mt_mm": {
+        "count": 309.0,
+        "mean": 21.339944983818768,
+        "std": 4.0107293633682355,
+        "min": 12.463,
+        "25%": 18.498,
+        "50%": 20.724,
+        "75%": 24.805,
+        "max": 33.807
+      }
+    },
+    "fallback_counts": [
+      3,
+      7,
+      5,
+      6,
+      7,
+      6
+    ],
+    "local_file": "work/day1/final_run/submissions/S3_apo_threshold060.csv"
+  },
+  {
+    "name": "S4_observed_deep_angle",
+    "file": "work/day1/final_run/submissions/S4_observed_deep_angle.csv",
+    "sha256": "406db57d2569332eea327093f7c251d4aea2786b39f59afc092fccc183a4bb17",
+    "params": {
+      "square": false,
+      "apo_thr": 0.5,
+      "pa_mode": "deep_half",
+      "fusion": "mean"
+    },
+    "rows": 309,
+    "summaries": {
+      "pa_deg": {
+        "count": 309.0,
+        "mean": 15.791051779935273,
+        "std": 4.267294378818029,
+        "min": 9.661,
+        "25%": 13.149,
+        "50%": 14.889,
+        "75%": 17.973,
+        "max": 34.506
+      },
+      "fl_mm": {
+        "count": 309.0,
+        "mean": 83.10753074433657,
+        "std": 21.543439935091065,
+        "min": 30.0,
+        "25%": 68.873,
+        "50%": 83.949,
+        "75%": 97.247,
+        "max": 138.11
+      },
+      "mt_mm": {
+        "count": 309.0,
+        "mean": 21.338825242718446,
+        "std": 4.008213581972821,
+        "min": 12.401,
+        "25%": 18.459,
+        "50%": 20.802,
+        "75%": 24.787,
+        "max": 33.739
+      }
+    },
+    "fallback_counts": [
+      0,
+      6,
+      5,
+      6,
+      7,
+      6
+    ],
+    "local_file": "work/day1/final_run/submissions/S4_observed_deep_angle.csv"
+  },
+  {
+    "name": "S5_robust_model_median",
+    "file": "work/day1/final_run/submissions/S5_robust_model_median.csv",
+    "sha256": "cccc27d2f19bd74880c14630f3ec087a35f6c660a0a7195cc7e3e6664f05f7de",
+    "params": {
+      "square": false,
+      "apo_thr": 0.5,
+      "pa_mode": "depth_fit",
+      "fusion": "median",
+      "valid_heads_only": true
+    },
+    "rows": 309,
+    "summaries": {
+      "pa_deg": {
+        "count": 309.0,
+        "mean": 15.656637540453074,
+        "std": 4.355826151157277,
+        "min": 8.131,
+        "25%": 12.575,
+        "50%": 14.546,
+        "75%": 18.08,
+        "max": 34.131
+      },
+      "fl_mm": {
+        "count": 309.0,
+        "mean": 83.87245954692557,
+        "std": 22.27937834742862,
+        "min": 30.0,
+        "25%": 68.796,
+        "50%": 83.696,
+        "75%": 98.089,
+        "max": 136.67
+      },
+      "mt_mm": {
+        "count": 309.0,
+        "mean": 21.412524271844664,
+        "std": 4.074524251994432,
+        "min": 12.44,
+        "25%": 18.483,
+        "50%": 20.823,
+        "75%": 25.014,
+        "max": 33.809
+      }
+    },
+    "fallback_counts": [
+      0,
+      6,
+      5,
+      6,
+      7,
+      6
+    ],
+    "local_file": "work/day1/final_run/submissions/S5_robust_model_median.csv"
+  }
+]
